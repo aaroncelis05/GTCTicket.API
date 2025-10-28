@@ -1,0 +1,6 @@
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.csproj.AssemblyReference.cache
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.AssemblyInfoInputs.cache
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.AssemblyInfo.cs
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.csproj.CoreCompileInputs.cache
+C:\Users\Tech-2\GTCTicket.Api\obj\Debug\net8.0\GTCTicket.Api.MvcApplicationPartsAssemblyInfo.cache
